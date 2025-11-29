@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for DPL Season 4 - Join the ultimate cricket championship">
+    <title>DPL Season 4 - Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+    <!-- Background overlay -->
+    <div class="background-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="logo-section">
+                <div class="cricket-icon">🏏</div>
+                <h1 class="main-title">DPL Season 4</h1>
+                <p class="subtitle">Departmental Premier League</p>
+            </div>
+        </header>
+
+        <!-- Slideshow Banner -->
+        <section class="slideshow-container glass-panel">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h2>🏆 DPL Championship 2026</h2>
+                    <p>Be part of the ultimate cricket showdown of the year!</p>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h2>📅 January 2026</h2>
+                    <p>Mark your calendars - Registration closes soon!</p>
+                </div>
+            </div>
+
+            <!-- Slideshow indicators -->
+            <div class="slide-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+            </div>
+        </section>
+
+        <!-- Registration Form -->
+        <section class="form-container glass-panel">
+            <div class="form-header">
+                <h2>Team Registration</h2>
+                <p>Complete the form below to secure your spot in DPL Season 4</p>
+            </div>
+
+            <form id="registrationForm" class="registration-form">
+                <!-- Player Name -->
+                <div class="form-group slide-in">
+                    <label for="playerName">
+                        <span class="icon">👤</span>
+                        Player Name
+                    </label>
+                    <input type="text" id="playerName" name="playerName" placeholder="Enter your full name" required>
+                </div>
+
+                <!-- Age -->
+                <div class="form-group slide-in">
+                    <label for="age">
+                        <span class="icon">🎂</span>
+                        Age
+                    </label>
+                    <input type="number" id="age" name="age" placeholder="Enter your age" min="15" max="100" required>
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group slide-in">
+                    <label for="gender">
+                        <span class="icon">⚧</span>
+                        Gender
+                    </label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- PS Number -->
+                <div class="form-group slide-in">
+                    <label for="psNo">
+                        <span class="icon">🆔</span>
+                        PS Number
+                    </label>
+                    <input type="text" id="psNo" name="psNo" placeholder="Enter your PS Number" required>
+                </div>
+
+                <!-- Department Number -->
+                <div class="form-group slide-in">
+                    <label for="deptNo">
+                        <span class="icon">🔢</span>
+                        Department Number
+                    </label>
+                    <input type="text" id="deptNo" name="deptNo" placeholder="Enter department number" required>
+                </div>
+
+                <!-- Department Name -->
+                <div class="form-group slide-in">
+                    <label for="department">
+                        <span class="icon">🏢</span>
+                        Department Name
+                    </label>
+                    <input type="text" id="department" name="department" placeholder="Enter your department" required>
+                </div>
+
+                <!-- Seating Location -->
+                <div class="form-group slide-in">
+                    <label for="seatingLocation">
+                        <span class="icon">💺</span>
+                        Seating Location
+                    </label>
+                    <input type="text" id="seatingLocation" name="seatingLocation" placeholder="Enter seating location"
+                        required>
+                </div>
+
+                <!-- Bus Route -->
+                <div class="form-group slide-in">
+                    <label for="busRoute">
+                        <span class="icon">🚌</span>
+                        Bus Route
+                    </label>
+                    <input type="text" id="busRoute" name="busRoute" placeholder="Enter bus route" required>
+                </div>
+
+                <!-- Mobile Number -->
+                <div class="form-group slide-in">
+                    <label for="mobile">
+                        <span class="icon">📱</span>
+                        Mobile Number
+                    </label>
+                    <input type="tel" id="mobile" name="mobile" placeholder="Enter 10-digit mobile number"
+                        pattern="[0-9]{10}" required>
+                    <small class="input-hint">Enter 10 digits only</small>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group slide-in">
+                    <label for="email">
+                        <span class="icon">📧</span>
+                        Email Address
+                    </label>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    <small class="input-hint">Confirmation will be sent to this email</small>
+                </div>
+
+                <!-- Player Role -->
+                <div class="form-group slide-in">
+                    <label for="playerRole">
+                        <span class="icon">🏏</span>
+                        Player Role
+                    </label>
+                    <select id="playerRole" name="playerRole" required>
+                        <option value="">Select Player Role</option>
+                        <option value="Batsman">Batsman</option>
+                        <option value="Bowler">Bowler</option>
+                        <option value="Batting All-Rounder">Batting All-Rounder</option>
+                        <option value="Bowling All-Rounder">Bowling All-Rounder</option>
+                        <option value="Fielder">Fielder</option>
+                        <option value="Wicket Keeper">Wicket Keeper</option>
+                    </select>
+                </div>
+
+                <!-- Photo Upload -->
+                <div class="form-group slide-in">
+                    <label for="photo">
+                        <span class="icon">📷</span>
+                        Player Photo
+                    </label>
+                    <input type="file" id="photo" name="photo" accept="image/*" required>
+                    <small class="input-hint">Upload a clear photo (JPG, PNG, max 5MB)</small>
+                </div>
+
+                <!-- T-shirt Size -->
+                <div class="form-group slide-in">
+                    <label for="tshirtSize">
+                        <span class="icon">👕</span>
+                        T-shirt Size
+                    </label>
+                    <select id="tshirtSize" name="tshirtSize" required>
+                        <option value="">Select T-shirt Size</option>
+                        <option value="XS">XS - Extra Small</option>
+                        <option value="S">S - Small</option>
+                        <option value="M">M - Medium</option>
+                        <option value="L">L - Large</option>
+                        <option value="XL">XL - Extra Large</option>
+                        <option value="XXL">XXL - Double XL</option>
+                        <option value="XXXL">XXXL - Triple XL</option>
+                    </select>
+                </div>
+
+                <!-- T-shirt Name -->
+                <div class="form-group slide-in">
+                    <label for="tshirtName">
+                        <span class="icon">✏️</span>
+                        T-shirt Name
+                    </label>
+                    <input type="text" id="tshirtName" name="tshirtName" placeholder="Name to print on T-shirt"
+                        required>
+                    <small class="input-hint">This will be printed on your jersey</small>
+                </div>
+
+                <!-- T-shirt Number -->
+                <div class="form-group slide-in">
+                    <label for="tshirtNumber">
+                        <span class="icon">🔢</span>
+                        T-shirt Number
+                    </label>
+                    <input type="number" id="tshirtNumber" name="tshirtNumber" placeholder="Enter jersey number (1-99)"
+                        min="1" max="99" required>
+                    <small class="input-hint">Choose your preferred jersey number</small>
+                </div>
+
+                <!-- Willing to be -->
+                <div class="form-group slide-in">
+                    <label for="willingToBe">
+                        <span class="icon">🎯</span>
+                        Willing to be
+                    </label>
+                    <select id="willingToBe" name="willingToBe" required>
+                        <option value="">Select Role Preference</option>
+                        <option value="Team Owner">Team Owner</option>
+                        <option value="Commentator">Commentator</option>
+                        <option value="Volunteer">Volunteer</option>
+                        <option value="Player Only">Player Only</option>
+                    </select>
+                    <small class="input-hint">Select if you want an additional role</small>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions slide-in">
+                    <button type="submit" id="submitBtn" class="submit-btn">
+                        <span class="btn-text">Register Now</span>
+                        <span class="btn-icon">🏏</span>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 DPL Season 4. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content glass-panel">
+            <div class="success-icon">✅</div>
+            <h2>Registration Successful!</h2>
+            <p>Welcome to DPL Season 4!</p>
+            <p class="success-message">A confirmation email has been sent to your email address with further details.
+            </p>
+            <button id="closeModal" class="close-modal-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
